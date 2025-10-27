@@ -1,0 +1,33 @@
+{
+  "name": "beamer-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for creating slides and posters with LaTeX Beamer",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "beamer-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "beamer",
+    "latex",
+    "slides",
+    "poster",
+    "presentation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
